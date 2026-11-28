@@ -1,4 +1,4 @@
-```md
+
 <h1 align="left">
   Hi 👋, I'm Momoh Sawi
 </h1>
@@ -74,4 +74,4 @@ Currently focused on full-stack web development, strengthening my JavaScript fou
 <p align="left">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CodeWithSawi&layout=compact&hide_border=true&bg_color=0d1117&title_color=22d3ee&text_color=c9d1d9" alt="Top Languages"/>
 </p>
-```
+
